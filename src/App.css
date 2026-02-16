@@ -1,0 +1,112 @@
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.footer {
+
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #2d2121;
+  text-align: center;
+  padding: 15px 0;
+}
+
+
+
+
+
+
+
+
+/* Header styling */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: linear-gradient(90deg, #1e1f22, #2c2f36);
+  padding: 20px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.header img {
+  width: 40px;
+  height: 40px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Main list below */
+
+article {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  width: 100%;
+  margin: 40px 0;
+  padding: 20px;
+
+  background: #1e1f22;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+
+  transition: transform 0.3s ease;
+}
+
+article:hover {
+  transform: translateY(-6px);
+}
+
+/* LEFT IMAGE */
+.main-image img {
+  width: 260px;
+  height: 180px;
+  
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+/* RIGHT SIDE CONTENT */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: white;
+  flex: 1; /* takes remaining space */
+}
+
+.info span {
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.info a {
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: #61dafb;
+  transition: color 0.3s ease;
+}
+
+.info a:hover {
+  color: #21a1f1;
+}
+
+.info p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.8;
+}
